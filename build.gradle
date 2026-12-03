@@ -11,6 +11,7 @@ allprojects {
 }
 
 def ROBOT_MAIN_CLASS = "com.stuypulse.robot.Main"
+final String STUYLIB_VERSION = '61cedd1b41'
 
 sourceCompatibility = JavaVersion.VERSION_17
 targetCompatibility = JavaVersion.VERSION_17
@@ -73,6 +74,8 @@ dependencies {
     simulationRelease wpi.sim.enableRelease()
 
     testImplementation 'junit:junit:4.13.1'
+    
+    implementation "com.github.StuyPulse:StuyLib:${STUYLIB_VERSION}";
 }
 
 // Simulation configuration (e.g. environment variables).
