@@ -19,16 +19,10 @@ public interface Settings {
         public final double ROTATIONAL_DEADBAND_RAD_PER_S = 0.1;
         public interface Constraints {
             public final double MAX_VELOCITY_M_PER_S = 4.16;
-            public final double MAX_VELOCITY_SOTM_M_PER_S = 1.75;
-            public final double MAX_VELOCITY_FOTM_M_PER_S = 4.16;
 
             public final double MAX_ANGULAR_VEL_RAD_PER_S = Units.degreesToRadians(300.0);
-            public final double MAX_ANGULAR_VEL_SOTM_RAD_PER_S = Units.degreesToRadians(75.0);
-            public final double MAX_ANGULAR_VEL_FOTM_RAD_PER_S = Units.degreesToRadians(150.0);
 
             public final double MAX_ACCEL_M_PER_S_SQUARED = 15.0;
-            public final double MAX_ACCEL_M_PER_S_SQUARED_SOTM = 4.0;
-            public final double MAX_ACCEL_M_PER_S_SQUARED_FOTM = 15.0;
             public final double MAX_ANGULAR_ACCEL_RAD_PER_S_SQUARED = Units.degreesToRadians(900.0);
         }
     }
